@@ -8,11 +8,6 @@
 
 ## 🚀 Features
 
-### 🎨 Professional Interface
-- **Realistic CV Upload Portal** with modern UI/UX
-- **Responsive Design** that works on all devices
-- **Professional Styling** mimicking actual recruitment platforms
-- **User-Friendly Form** with comprehensive fields
 
 ### ⚠️ Intentional Vulnerabilities
 - **Unrestricted File Upload** - Accepts PHP, HTML, PHTML files

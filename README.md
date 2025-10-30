@@ -1,29 +1,24 @@
-# 🔥 PHP Web Security Learning Lab
+# PHP Web Security Learning Lab
 
-## 🎯 Project Overview
+##  Project Overview
 
 **PHP Web Security Learning Lab** is a deliberately vulnerable CV upload portal designed for educational purposes in web application security. This project demonstrates real-world file upload vulnerabilities while maintaining a professional-looking interface that mimics actual job application platforms.
 
-> ⚠️ **SECURITY DISCLAIMER**: This project contains intentional vulnerabilities for educational purposes. DO NOT deploy in production environments.
+> **SECURITY DISCLAIMER**: This project contains intentional vulnerabilities for educational purposes. DO NOT deploy in production environments.
 
-## 🚀 Features
+## Features
 
 
-### ⚠️ Intentional Vulnerabilities
+###  Intentional Vulnerabilities
 - **Unrestricted File Upload** - Accepts PHP, HTML, PHTML files
 - **Weak File Validation** - Easy to bypass security checks
 - **Direct File Access** - Uploaded files accessible without authentication
 - **Path Traversal** - Potential directory traversal vulnerabilities
 - **No Input Sanitization** - Various injection possibilities
 
-## 🛠️ Tech Stack
 
-- **Backend**: PHP (with intentional security flaws)
-- **Frontend**: HTML5, CSS3, JavaScript
-- **Storage**: Local file system
-- **Security**: Deliberately vulnerable for learning
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 cv-upload-site/
@@ -36,7 +31,7 @@ cv-upload-site/
     └── (potential malicious files)
 ```
 
-## 🎯 Learning Objectives
+
 
 ### 🔍 Vulnerability Analysis
 - **File Upload Exploitation**
@@ -52,7 +47,7 @@ cv-upload-site/
 - **Secure File Storage**
 - **Access Control Implementation**
 
-## 🚀 Quick Start
+##  Quick Start
 
 ### Prerequisites
 - PHP 7.0+
@@ -74,7 +69,7 @@ php -S localhost:8000
 # Open http://localhost:8000 in your browser
 ```
 
-## 🔬 Hands-On Labs
+##  Hands-On Labs
 
 ### Lab 1: Basic File Upload Exploit
 1. Create a simple PHP web shell:
@@ -148,9 +143,7 @@ $storage_path = '/var/storage/uploads/' . $safe_filename;
 
 
 
-## 📜 License
 
-This project is licensed for educational purposes. See LICENSE file for details.
 
 ## 👨💻 Author
 
@@ -158,11 +151,6 @@ This project is licensed for educational purposes. See LICENSE file for details.
 - GitHub: [@taind345](https://github.com/taind345)
 - Project: PHP Web Security Learning Lab
 
-## 🌟 Acknowledgments
-
-- Inspired by OWASP security guidelines
-- Designed for cybersecurity education
-- Built for hands-on learning experiences
 
 
 
